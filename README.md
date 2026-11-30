@@ -10,7 +10,7 @@ Landing page profissional desenvolvida utilizando React, Vite, JavaScript e CSS.
 
 ## Acesso ao site
 
-[Visitar minha Landing Page]((https://landing-page-profissional-lake.vercel.app/#sobre))
+[Visitar minha Landing Page](https://landing-page-profissional-lake.vercel.app/#sobre)
 
 ## Tecnologias utilizadas
 
