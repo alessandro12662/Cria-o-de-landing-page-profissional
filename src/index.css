@@ -1,0 +1,227 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  color: #000000;
+  background: #ffffff;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  color: #0000ee;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.cabecalho {
+  background: #eeeeee;
+  border-bottom: 1px solid #999999;
+  padding: 10px 0;
+}
+
+.cabecalho-conteudo,
+.inicio-conteudo,
+.botoes,
+.menu,
+.links,
+.tecnologias {
+  display: flex;
+}
+
+.cabecalho-conteudo {
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  color: #000000;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.menu {
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.menu a {
+  color: #000000;
+  font-size: 14px;
+}
+
+.secao {
+  padding: 35px 0;
+  border-bottom: 1px solid #cccccc;
+}
+
+.secao-cinza {
+  background: #f5f5f5;
+}
+
+.titulo-secao {
+  margin-bottom: 15px;
+}
+
+.inicio-conteudo {
+  align-items: center;
+  gap: 25px;
+}
+
+.inicio-texto h1 {
+  font-size: 32px;
+  margin: 5px 0;
+}
+
+.inicio-texto h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.frase {
+  margin-bottom: 15px;
+}
+
+.foto {
+  width: 180px;
+  border: 1px solid #999999;
+}
+
+.botoes,
+.links,
+.tecnologias {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.botao {
+  display: inline-block;
+  padding: 8px 12px;
+  background: #dddddd;
+  color: #000000;
+  border: 1px solid #999999;
+  text-decoration: none;
+}
+
+.botao-claro {
+  background: #ffffff;
+}
+
+.texto-sobre {
+  max-width: 700px;
+}
+
+.grade {
+  display: block;
+}
+
+.card {
+  border: 1px solid #999999;
+  background: #ffffff;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  margin-bottom: 5px;
+}
+
+.lista-habilidades li {
+  margin-left: 15px;
+  list-style: disc;
+}
+
+.card-projeto img {
+  margin-bottom: 8px;
+  border: 1px solid #cccccc;
+}
+
+.tecnologias {
+  margin: 8px 0;
+}
+
+.tecnologias li {
+  border: 1px solid #aaaaaa;
+  font-size: 13px;
+  padding: 2px 5px;
+}
+
+.linha-do-tempo {
+  margin-left: 15px;
+  border-left: 1px solid #999999;
+  padding-left: 15px;
+}
+
+.linha-do-tempo li {
+  margin-bottom: 15px;
+}
+
+.ano {
+  font-weight: bold;
+}
+
+.lista-contatos li {
+  margin-bottom: 6px;
+  word-break: break-word;
+}
+
+.rodape {
+  background: #eeeeee;
+  border-top: 1px solid #999999;
+  text-align: center;
+  padding: 15px;
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: 92%;
+  }
+
+  .cabecalho-conteudo {
+    display: block;
+  }
+
+  .logo {
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .menu {
+    gap: 6px 10px;
+  }
+
+  .inicio-conteudo {
+    display: block;
+  }
+
+  .foto {
+    width: 160px;
+    margin-top: 15px;
+  }
+
+  .inicio-texto h1 {
+    font-size: 26px;
+  }
+
+  .secao {
+    padding: 25px 0;
+  }
+}
