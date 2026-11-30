@@ -1,14 +1,24 @@
-# Landing page profissional
+# Landing Page Profissional
 
-Página profissional de Alessandro, Técnico em Informática (IFRN, campus Pau dos Ferros).
-Feita com React + Vite e CSS puro.
+**Aluno:** Alessandro Henrique do Rego
 
-- Página publicada: COLE AQUI O LINK DA VERCEL
-- Print da página: ![Print da página](print.png)
+**Curso:** Técnico Integrado em Informática – IFRN
 
-## Como rodar
+## Sobre o projeto
 
-```bash
-npm install
-npm run dev
-```
+Landing page profissional desenvolvida utilizando React, Vite, JavaScript e CSS.
+
+## Acesso ao site
+
+[Visitar minha Landing Page]((https://landing-page-profissional-lake.vercel.app/#sobre))
+
+## Tecnologias utilizadas
+
+- React
+- Vite
+- JavaScript
+- CSS
+
+## Captura de tela
+
+<img width="1005" height="625" alt="image" src="https://github.com/user-attachments/assets/8bfbbafc-8d91-4571-ab62-100f88d47cfb" />
